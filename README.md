@@ -1,2 +1,3 @@
-# gui-password-manager-
-my first gui password manager 
+# GUI Password Manager
+My first gui password manager.  
+
